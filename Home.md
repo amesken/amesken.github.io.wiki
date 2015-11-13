@@ -2,6 +2,6 @@
 
 ***
 
-Nevertheless, you better go to {this page}(http://amesken.github.io./) to see usefull info.
+Nevertheless, you better go to [this page](http://amesken.github.io./) to see usefull info.
 
 ***
